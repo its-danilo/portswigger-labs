@@ -5,7 +5,7 @@ Meus writeups dos labs da [Web Security Academy](https://portswigger.net/web-sec
 | Categoria | Writeups |
 |---|---|
 | [IDOR](IDOR/) | 6 |
-| [Access-Control](Access-Control/) | 1 |
+| [Access-Control](Access-Control/) | 2 |
 | [SQLi](SQLi/) | 0 |
 | [XSS](XSS/) | 0 |
 | [CSRF](CSRF/) | 0 |
